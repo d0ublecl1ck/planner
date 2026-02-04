@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planner"
+  short_description: "Help with Planner tasks and workflows"
+  default_prompt: "Use $planner to produce a step-by-step implementation plan with dependencies, risks, and a testing strategy."
